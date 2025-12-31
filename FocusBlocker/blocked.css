@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(800px 400px at top, #1b2a52, #070b14);
+    font-family: system-ui;
+    color: #fff;
+}
+
+.box {
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .12);
+    padding: 20px;
+    border-radius: 18px;
+    width: min(520px, 95%);
+}
+
+.muted {
+    opacity: .75
+}
+
+code {
+    display: block;
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .08);
+    word-break: break-all;
+}
+
+button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background: #3b82f655;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+}

@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "FocusBlocker",
+    "version": "1.0.0",
+    "description": "Pomodoro + Block distracting sites during focus time.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "FocusBlocker"
+    },
+    "permissions": [
+        "storage",
+        "tabs",
+        "webNavigation"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}

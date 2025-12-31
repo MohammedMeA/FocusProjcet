@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>FocusBlocker</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <div class="header">
+        <div class="title">FocusBlocker</div>
+        <div id="status" class="pill off">Not focusing</div>
+    </div>
+
+    <div class="card">
+        <div class="muted" id="timeLeft"></div>
+        <div class="muted" id="trialInfo"></div>
+
+        <div class="row">
+            <input id="minutes" type="number" min="1" value="25" />
+            <button id="start" class="primary">Start</button>
+        </div>
+
+        <div class="row">
+            <button id="stop" class="danger">Stop</button>
+        </div>
+
+        <hr />
+
+        <div class="muted">Blocklist (one domain per line)</div>
+        <textarea id="blocklist"></textarea>
+
+        <div class="row">
+            <button id="saveList">Save</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
